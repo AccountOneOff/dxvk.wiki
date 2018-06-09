@@ -90,7 +90,7 @@ Below is a list of games that have been known to run reasonably well, with no or
 | Ris of the Tomb Raider                      |                                      | Has a native port
 | Seven Days Long Gone                        |                                      |
 | Session Demo v002                           | 0.54                                 |
-| Skyrim: Special Edition                     |                                      |
+| Skyrim: Special Edition                     |                                      | Requires xact installed via winetricks and xaudio2_7 set to native in winecfg
 | Shape of the World                          | 0.53                                 |
 | Sleeping Dogs Definitive Edition            | 0.54                                 | Requires `DXVK_FAKE_DX10_SUPPORT=1`
 | Sniper Elite: Nazi Zombie Army 2            |                                      |
