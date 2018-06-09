@@ -36,6 +36,7 @@ Below is a list of games that have been known to run reasonably well, with no or
 | Diablo III                                  | 0.54                                 | Requires 64-bit and Wine Staging
 | Dirt 3                                      | 0.54                                 |
 | Dirt 4                                      | DE9FFDC                              |
+| Dishonored 2                                | 0.54                                 |
 | Divinity: Original Sin 2                    | E8AC81F                              | Requires `xact` installed via winetricks
 | Dragon Ball: Xenoverse 2                    | 5CC3AFC                              |
 | Dungeons & Dragons: Chronicles of Mystara   | 0.54                                 | Requires `xact` installed via winetricks
