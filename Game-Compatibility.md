@@ -13,7 +13,7 @@ Below is a list of games that have been known to run reasonably well, with no or
 | Assassin's Creed Unity                      |                                      |
 | Assetto Corsa                               |                                      |
 | Batman Arkham Knight                        |                                      |
-| Batman: The Telltale Series                 |                                      |
+| Batman: The Telltale Series                 | 0.54                                 |
 | Battlefield 1                               | 0.53                                 |
 | Battlefield 3                               | 0.54                                 |
 | Battlefield 4                               | 0.53                                 |
@@ -101,9 +101,11 @@ Below is a list of games that have been known to run reasonably well, with no or
 | Tomb Raider                                 |                                      | Has a native port
 | Totally Accurate Battlegrounds              | 0.54                                 |
 | The Crew                                    |                                      |
+| The Elder Scrolls                           | 0.54                                 |
 | The Evil Within                             |                                      |
 | The Evil Within 2                           |                                      |
 | The Solus Project                           |                                      |
+| The Walking Dead: A New Frontier            | 0.53                                 |
 | The Witcher 3                               | 0.54                                 |
 | Theif                                       | F77392A                              |
 | Titanfall 2                                 |                                      |
