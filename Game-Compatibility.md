@@ -76,7 +76,7 @@ Below is a list of games that have been known to run reasonably well, with no or
 | NieR: Automata                              | 0.53                                 |
 | Okami HD                                    |                                      |
 | Outlast 2                                   |                                      |
-| Overwatch                                   | 0.54                                 |
+| Overwatch                                   | 0.54                                 | Stutters due to shader compilation
 | Path of Exile                               | 0.53                                 | Requires [ole32 Wine patch](https://github.com/GloriousEggroll/ge-wine/blob/master/pathofexile.patch)
 | Pro Evolution Soccer 2018                   |                                      |
 | Prey                                        |                                      |
