@@ -101,7 +101,7 @@ Below is a list of games that have been known to run reasonably well, with no or
 | Tomb Raider                                 |                                      | Has a native port
 | Totally Accurate Battlegrounds              | 0.54                                 |
 | The Crew                                    |                                      |
-| The Elder Scrolls                           | 0.54                                 |
+| The Elder Scrolls: Legends                  | 0.54                                 |
 | The Evil Within                             |                                      |
 | The Evil Within 2                           |                                      |
 | The Solus Project                           |                                      |
