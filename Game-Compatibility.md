@@ -4,6 +4,7 @@ Below is a list of games that have been known to run reasonably well, with no or
 | --------------------------------------------|--------------------------------------|---
 | ABZU                                        |                                      | 
 | Agony                                       | FC85738                              |
+| Aliens vs Predator                          | 1E7A05C                              |
 | Ancestors Legacy                            | 0.54                                 |
 | Anno 2070                                   |                                      |
 | ArcheAge                                    |                                      |
@@ -104,7 +105,7 @@ Below is a list of games that have been known to run reasonably well, with no or
 | The Solus Project                           |                                      |
 | The Walking Dead: A New Frontier            | 0.53                                 |
 | The Witcher 3                               | 0.54                                 |
-| Theif                                       | F77392A                              |
+| Thief                                       | F77392A                              |
 | Titanfall 2                                 |                                      |
 | TrackMania 2                                |                                      |
 | TT Isle Of Man                              |                                      |
