@@ -65,7 +65,6 @@ Below is a list of games that have been known to run reasonably well, with no or
 | Megadimension Neptunia VII                  |                                      | Requires `devenum quartz wmp10` installed via winetricks
 | Metal Gear Solid V: Ground Zeroes           |                                      |
 | Metal Gear Solid V: The Phantom Pain        |                                      |
-| Middle Earth: Shadow of Mordor              | 0.54                                 | Has a native port
 | Mirror's Edge Catalyst                      |                                      |
 | Mortal Kombat X                             | 0.54                                 | Stutters due to shader compilation
 | NBA 2K15                                    |                                      |
@@ -87,7 +86,6 @@ Below is a list of games that have been known to run reasonably well, with no or
 | Realm Royale                                | 0.54                                 | Low res textures even when settings are maxed
 | Red Faction: Armageddon                     |                                      |
 | Red Faction: Guerilla                       |                                      |
-| Ris of the Tomb Raider                      |                                      | Has a native port
 | Seven Days Long Gone                        |                                      |
 | Session Demo v002                           | 0.54                                 |
 | Skyrim: Special Edition                     |                                      | Requires xact installed via winetricks and xaudio2_7 set to native in winecfg
@@ -98,7 +96,6 @@ Below is a list of games that have been known to run reasonably well, with no or
 | Sonic Forces                                |                                      |
 | Sword Art Online: Fatal Bullet              |                                      |
 | Tekken 7                                    |                                      |
-| Tomb Raider                                 |                                      | Has a native port
 | Totally Accurate Battlegrounds              | 0.54                                 |
 | The Crew                                    |                                      |
 | The Elder Scrolls: Legends                  | 0.54                                 |
